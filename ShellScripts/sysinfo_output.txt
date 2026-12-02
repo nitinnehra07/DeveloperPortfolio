@@ -1,0 +1,23 @@
+======================================
+SYSTEM INFORMATION REPORT
+======================================
+Name: Nitin Nehra
+Roll Number: 2601010034
+Date: Wed Dec  2 13:07:56 UTC 2026
+
+CPU INFORMATION
+CPU Model: AMD Ryzen 5 3550H with Radeon Vega Mobile Gfx
+CPU Cores: 4
+
+MEMORY INFORMATION
+Total Memory: 6.7Gi
+Used Memory: 549Mi
+
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+   8676 sysinfo.sh      12.5
+      7 init             0.0
+     95 systemd-udevd    0.0
+
+Report generated successfully.
+======================================
